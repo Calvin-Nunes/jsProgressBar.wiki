@@ -11,7 +11,7 @@ Instantiate the gauge by selecting a node element and calling `JsProgressGauge()
 
     let myProgressGauge = $("#gaugeHolder").JsProgressGauge({});
 
-if done correctly, `myProgressGauge` will receive an object with `{options, jQueryElement, setValue())` and the progress gauge will be rendered.
+if done correctly, `myProgressGauge` will receive an object with `{options, jQueryElement, setValue()}` and the progress gauge will be rendered.
 
 ## _**Options:**_
 **type**:<br> 
