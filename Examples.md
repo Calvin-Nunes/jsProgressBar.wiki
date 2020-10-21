@@ -57,26 +57,26 @@ The above code will produce this Progress Gauge:<br>
 
 ***
     let options = {
-        backgroundColor: "rgba(0, 0, 40, 0.5)"
-        barHeight: "25px"
-        barRadius: 15
-        boldLabels: true
-        duration: 1000
-        fillBackgroundColor: "linear-gradient(90deg,  #990099 10%, #aa2299 80%, #dd44aa 100%)"
-        fillRadius: 15
-        fillSize: "25px"
-        labelAlignment: "center"
-        labelColor: "#990099"
-        labelFontSize: 14
-        labelPosition: "top"
-        labelUnit: "%"
-        showLabel: true
-        showTitle: true
-        title: "Loading..."
-        titleColor: "#990099"
-        type: "line"
-        value: 94
-        width: "100%"
+        backgroundColor: "rgba(0, 0, 40, 0.5)",
+        barHeight: "25px",
+        barRadius: 15,
+        boldLabels: true,
+        duration: 1000,
+        fillBackgroundColor: "linear-gradient(90deg,  #990099 10%, #aa2299 80%, #dd44aa 100%)",
+        fillRadius: 15,
+        fillSize: "25px",
+        labelAlignment: "center",
+        labelColor: "#990099",
+        labelFontSize: 14,
+        labelPosition: "top",
+        labelUnit: "%",
+        showLabel: true,
+        showTitle: true,
+        title: "Loading...",
+        titleColor: "#990099",
+        type: "line",
+        value: 94,
+        width: "100%",
     }
     let lineProgress = $("#gaugeBox").JsProgressGauge(options);
 
