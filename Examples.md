@@ -25,7 +25,7 @@
     let lineProgress = $("#gaugeBox").JsProgressGauge(options);
 
 The above code will produce this Progress Gauge:<br>
-![gauge1](https://ibb.co/z6JnDMq)
+![gauge1](https://imgur.com/wLqHRmC)
 ***
     let options = {
         animated: true,
@@ -53,7 +53,7 @@ The above code will produce this Progress Gauge:<br>
     let lineProgress = $("#gaugeBox").JsProgressGauge(options);
 
 The above code will produce this Progress Gauge:<br>
-![gauge2](https://ibb.co/GJWVv5q)
+![gauge2](https://imgur.com/6EURynf)
 
 ***
     let options = {
@@ -81,4 +81,4 @@ The above code will produce this Progress Gauge:<br>
     let lineProgress = $("#gaugeBox").JsProgressGauge(options);
 
 The above code will produce this Progress Gauge:<br>
-![gauge3](https://ibb.co/QjWq2Rg)
+![gauge3](https://imgur.com/uOkpKn6)
