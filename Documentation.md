@@ -158,7 +158,13 @@ _default:_ `null`<br>
 _arguments_: `(percent, htmlDisplayElement)`
 
 set a function here to override the default value label and show whatever HTML you want in the display label. this function will be called each time the label would be updated or created. 
-            
+***
+**onFinish**:<br> 
+_datatype:_ `function`<br>
+_default:_ `null`<br>
+_arguments_: `(percent, options)`
+
+If you are updating the gauge using `setValue()`, when the gauge value reaches `100`, this function will be called as callback.           
 ***
 ## _**Methods**_:
 `setValue(newValue)`<br>
