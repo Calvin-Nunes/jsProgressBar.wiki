@@ -7,9 +7,11 @@ Simply clone or download the src folder and include in your html project:<br>
 *jsProgressGauge depends of **jQuery** to fully work.*
 
 # How to Use:
-Instantiate the gauge passing a parent element and an options object, like this:
+Instantiate the gauge by selecting a node element and calling `JsProgressGauge()`, passing an options object, like this:
 
-    let myProgressGauge = new JsProgressGauge(document.getElementById("gaugeHolder"), {});
+    let myProgressGauge = $("#gaugeHolder").JsProgressGauge({});
+
+if done correctly, `myProgressGauge` will receive an object with `{options, jQueryElement, setValue())` and the progress gauge will be rendered.
 
 ## _**Options:**_
 **type**:<br> 
